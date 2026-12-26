@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/pt/hero.png" alt="Mec Tracker: faça o texto seguir qualquer coisa no Premiere Pro"></p>
+<p align="center"><img src="docs/images/pt/banner.png" alt="Mec Tracker: faça o texto seguir qualquer coisa no Premiere Pro"></p>
 
 <p align="center"><b>Transforme o tracking de máscara nativo do Premiere Pro em keyframes de Transform, em poucos cliques.</b></p>
 

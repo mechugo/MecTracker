@@ -1,4 +1,4 @@
-// Gera o banner do topo do README (docs/images/<en|pt>/hero.png): cena desenhada + botão de rastrear com o mouse clicando.
+// Gera o banner do topo do README (docs/images/<en|pt>/banner.png): cena desenhada + botão de rastrear com o mouse clicando.
 // Uso: node banner.js <logo em alta .png> <pasta docs/images>   (PW_CHANNEL=chrome usa o Chrome do PC)
 const { chromium } = require('playwright'); const path = require('path'); const fs = require('fs'); 
 const [logo, outDir] = process.argv.slice(2);
@@ -45,7 +45,7 @@ const scene = (t) => `<svg viewBox="0 0 746 600" xmlns="http://www.w3.org/2000/s
       <svg class="cur" viewBox="0 0 150 150"><circle cx="40" cy="36" r="27" fill="#fff" opacity=".22"/><circle cx="40" cy="36" r="40" fill="none" stroke="#fff" stroke-width="3" opacity=".45"/>
       <path d="M40 34 L40 113 L58 96 L71 126 L87 119 L74 90 L99 90 Z" fill="#fff" stroke="#10131a" stroke-width="5" stroke-linejoin="round" style="filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))"/></svg>`);
     await q.waitForTimeout(300);
-    await q.screenshot({ path: path.join(outDir, lang, 'hero.png') }); console.log('ok', lang);
+    await q.screenshot({ path: path.join(outDir, lang, 'banner.png') }); console.log('ok', lang);
     await q.close();
   }
   await b.close();

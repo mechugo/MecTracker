@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/en/hero.png" alt="Mec Tracker: make text follow anything in Premiere Pro"></p>
+<p align="center"><img src="docs/images/en/banner.png" alt="Mec Tracker: make text follow anything in Premiere Pro"></p>
 
 <p align="center"><b>Turn Premiere Pro's native mask tracking into Transform keyframes, in a few clicks.</b></p>
 
