@@ -50,7 +50,7 @@ Mec Tracker is a free, open source panel for **Adobe Premiere Pro 2026**. Track 
 | ![Several clips](docs/images/en/3-several.png) | ![Paste straight](docs/images/en/4-straight.png) |
 | Select several masked clips and press **Track 3 Clips**. Then select the targets and press **Paste to 3 Clips**. Each target gets the track of the clip it overlaps most in time. | Tick the box and the button becomes **Track & Paste**. Mec Tracker tracks each selected clip and pastes onto the clip right above it. |
 
-Want a cleaner panel? Use **Hide options** to fold Position/Rotation/Scale and the interval into a one-line summary. The full step-by-step guide is in [docs/guides](docs/guides/MecTracker-Guide_en-us.pdf), and the same tips are in the panel's **Help** tab. (The PDF does not cover Claude control yet; for that see [Use with Claude](#use-with-claude-mcp).)
+Want a cleaner panel? Use **Hide options** to fold Position/Rotation/Scale and the interval into a one-line summary. The full step-by-step guide is in [docs/guides](docs/guides/MecTracker-Guide_en-us.pdf), and the same tips are in the panel's **Help** tab.
 
 ### Good to know
 

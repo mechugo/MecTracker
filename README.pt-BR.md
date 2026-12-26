@@ -50,7 +50,7 @@ O Mec Tracker é um painel gratuito e de código aberto para o **Adobe Premiere 
 | ![Vários clipes](docs/images/pt/3-several.png) | ![Colar direto](docs/images/pt/4-straight.png) |
 | Selecione vários clipes com máscara e aperte **Rastrear 3 Clipes**. Depois selecione os alvos e aperte **Colar em 3 Clipes**. Cada alvo recebe o rastreio do clipe com que ele mais coincide no tempo. | Marque a caixa e o botão vira **Rastrear e Colar**. O Mec Tracker rastreia cada clipe selecionado e cola no clipe logo acima dele. |
 
-Quer o painel mais limpo? Use **Ocultar opções** para recolher Posição/Rotação/Escala e o intervalo em um resumo de uma linha. O passo a passo completo está no [guia de uso](docs/guides/MecTracker-Guide_pt-br.pdf), e as mesmas dicas ficam na aba **Ajuda** do painel. (O PDF ainda não fala do controle pelo Claude; para isso veja [Usar com o Claude](#usar-com-o-claude-mcp).)
+Quer o painel mais limpo? Use **Ocultar opções** para recolher Posição/Rotação/Escala e o intervalo em um resumo de uma linha. O passo a passo completo está no [guia de uso](docs/guides/MecTracker-Guide_pt-br.pdf), e as mesmas dicas ficam na aba **Ajuda** do painel.
 
 ### Bom saber
 

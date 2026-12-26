@@ -1,8 +1,10 @@
-const { chromium } = require('playwright'); const path=require('path');
+const { chromium } = require('playwright'); const path=require('path'); const {pathToFileURL}=require('url');
 module.exports = async function shots(renderDir, outDir, lang){
- const b=await chromium.launch(); const p=await b.newPage({viewport:{width:340,height:1400},deviceScaleFactor:3});
+ const b=await chromium.launch({channel:process.env.PW_CHANNEL||undefined}); const p=await b.newPage({viewport:{width:340,height:1400},deviceScaleFactor:3});
  p.on('pageerror',e=>console.log('PAGEERR',e.message));
- await p.goto('file://'+path.join(renderDir,'index.html'));
+ // conexão de mentira com o Claude: não toca na porta de verdade
+ await p.addInitScript(()=>{window.WebSocket=class{constructor(){setTimeout(()=>this.onopen&&this.onopen(),0)} send(){} close(){}}});
+ await p.goto(pathToFileURL(path.resolve(renderDir,'index.html')).href);
  await p.addStyleTag({content:`
   .hl{box-shadow:0 0 0 2px #ff9f0a !important;}
   .mk{position:absolute;width:16px;height:16px;border-radius:8px;background:#ff9f0a;color:#1c1c1e;font:700 10px/16px Inter,Arial;text-align:center;z-index:9}
@@ -39,5 +41,8 @@ module.exports = async function shots(renderDir, outDir, lang){
  await state('direto',{sel:1,auto:true,hl:['chip-auto','btn-main']});
  await state('varios',{sel:3,auto:false,track:[fake(60,'A'),fake(60,'B'),fake(60,'C')],msg:L?'3 clipes rastreados. Agora selecione os alvos e clique em Colar.':'3 clips tracked. Now select the targets and click Paste.',hl:['btn-main']});
  await state('ajuda',{tab:'help',sel:1,auto:false});
+ // só a caixa do Claude, já conectada
+ await p.addStyleTag({content:'#page-help>*:not(:has(#chip-claude)){display:none!important}'}); await p.click('#chip-claude');
+ await state('claude',{tab:'help',sel:1,auto:false,hl:['chip-claude']});
  await b.close(); return res;
 };
