@@ -1,4 +1,4 @@
-<p align="center"><img src="com.mectracker/logo.png" height="40" alt="Mec Tracker"></p>
+<p align="center"><img src="docs/images/en/hero.png" alt="Mec Tracker: make text follow anything in Premiere Pro"></p>
 
 <p align="center"><b>Turn Premiere Pro's native mask tracking into Transform keyframes, in a few clicks.</b></p>
 
@@ -20,8 +20,6 @@
 
 > [!IMPORTANT]
 > **Works only in Adobe Premiere Pro 2026 (version 26.0) or later.** It does not work in Premiere Pro 2025 or older.
-
-![Mec Tracker panel](docs/images/en/hero.png)
 
 Mec Tracker is a free, open source panel for **Adobe Premiere Pro 2026**. Track a mask with Premiere's own tracker. Then let Mec Tracker turn that motion into **Transform** keyframes on a text, image, graphic or Nest, so the target follows the object. It can also do the opposite and **stabilize** the shot.
 
@@ -221,3 +219,5 @@ To publish a release, follow the checklist in [AGENTS.md](AGENTS.md#releasing-a-
 ## Credits
 
 Created by **Hugo Mec** · [@hugoeditor_](https://x.com/hugoeditor_)
+
+<sub>Independent project, not affiliated with or endorsed by Adobe. Adobe and Premiere Pro are trademarks of Adobe Inc.</sub>
